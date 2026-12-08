@@ -33,4 +33,4 @@ Data Analyst with a unique legal background, specialized in data extraction and 
 ### 3. [RappiPlus Project: From Data to Business Decisions]
 * **Overview:** Comprehensive evaluation of the commercial, operational, and product performance of the **RappiPlus** service across Argentina, Colombia, and Mexico. Through a progressive workflow in **Python**, **SQL**, **Inferential Statistics**, and **Business Intelligence**, this project audits transactional data quality, assesses net business profitability, identifies conversion funnel bottlenecks, measures weekly cohort retention, and validates checkout UI changes via A/B testing.
 * **Tools:** Python, Tableau, pandas, numpy, SQLAlchemy
-* **Link:** [Ver proyecto](./ruta-o-url-del-proyecto-3)
+* **Link:** [Ver proyecto](https://github.com/marianaburgos002-hub/-RappiPlus-Project-From-Data-to-Business-Decisions/tree/main)
