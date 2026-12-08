@@ -17,3 +17,20 @@ Data Analyst with a unique legal background, specialized in data extraction and 
 <p align="left"> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=marianaburgos002&show_icons=true&locale=en" alt="marianaburgos002" /></p>
+
+## Featured Projects
+
+### 1. [A/B Testing: Landing Page Conversion & Revenue Analysis]
+* **Overview:** An ecommerce digital marketing team needed a data-driven decision on whether to roll out **Landing Page B** over **Landing Page A** (control), evaluating impact on **conversion rate**, **average spend per converted user**, and behavior across **traffic sources** and **user types** (New vs. Returning) using a balanced dataset of **40,000 users**
+* **Tools:** SQL, Python, Power BI, Phyton, Pandas, SciPy, Statsmodels, Matplotlib, Seaborn. 
+* **Link:** [Ver proyecto](./ruta-o-url-del-proyecto-1)
+
+### 2. [Nombre del Proyecto 2]
+* **Overview:** Breve descripción del análisis, métrica clave o modelo construido.
+* **Tools:** Excel, SQL
+* **Link:** [Ver proyecto](./ruta-o-url-del-proyecto-2)
+
+### 3. [Nombre del Proyecto 3]
+* **Overview:** Breve descripción del flujo de datos, experimento o visualización.
+* **Tools:** Python, Tableau
+* **Link:** [Ver proyecto](./ruta-o-url-del-proyecto-3)
