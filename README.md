@@ -25,12 +25,12 @@ Data Analyst with a unique legal background, specialized in data extraction and 
 * **Tools:** SQL, Python, Power BI, Phyton, Pandas, SciPy, Statsmodels, Matplotlib, Seaborn. 
 * **Link:** [Ver proyecto](https://github.com/marianaburgos002-hub/-Landing-Page-A-B-Testing-Experiment)
 
-### 2. [Análisis Comercial Inmobiliario]
+### 2. [Comercial Analysis]
 * **Overview:** Business intelligence project designed to evaluate commercial performance, commission profitability, and customer retention in the real estate sector through a three-view executive dashboard (*Executive Overview*, *Commercial Analysis*, and *Cohort Analysis*).
 * **Tools:** Excel, SQL, Power BI & DAX.
-* **Link:** [Ver proyecto](./ruta-o-url-del-proyecto-2)
+* **Link:** [Ver proyecto](https://github.com/marianaburgos002-hub/-Real-Estate-Commercial-Analysis/tree/main)
 
-### 3. [Nombre del Proyecto 3]
-* **Overview:** Breve descripción del flujo de datos, experimento o visualización.
-* **Tools:** Python, Tableau
+### 3. [RappiPlus Project: From Data to Business Decisions]
+* **Overview:** Comprehensive evaluation of the commercial, operational, and product performance of the **RappiPlus** service across Argentina, Colombia, and Mexico. Through a progressive workflow in **Python**, **SQL**, **Inferential Statistics**, and **Business Intelligence**, this project audits transactional data quality, assesses net business profitability, identifies conversion funnel bottlenecks, measures weekly cohort retention, and validates checkout UI changes via A/B testing.
+* **Tools:** Python, Tableau, pandas, numpy, SQLAlchemy
 * **Link:** [Ver proyecto](./ruta-o-url-del-proyecto-3)
