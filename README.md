@@ -23,7 +23,7 @@ Data Analyst with a unique legal background, specialized in data extraction and 
 ### 1. [A/B Testing: Landing Page Conversion & Revenue Analysis]
 * **Overview:** An ecommerce digital marketing team needed a data-driven decision on whether to roll out **Landing Page B** over **Landing Page A** (control), evaluating impact on **conversion rate**, **average spend per converted user**, and behavior across **traffic sources** and **user types** (New vs. Returning) using a balanced dataset of **40,000 users**
 * **Tools:** SQL, Python, Power BI, Phyton, Pandas, SciPy, Statsmodels, Matplotlib, Seaborn. 
-* **Link:** [Ver proyecto](./ruta-o-url-del-proyecto-1)
+* **Link:** [Ver proyecto](https://github.com/marianaburgos002-hub/-Landing-Page-A-B-Testing-Experiment)
 
 ### 2. [Nombre del Proyecto 2]
 * **Overview:** Breve descripción del análisis, métrica clave o modelo construido.
