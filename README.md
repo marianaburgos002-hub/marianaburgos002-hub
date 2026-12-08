@@ -25,9 +25,9 @@ Data Analyst with a unique legal background, specialized in data extraction and 
 * **Tools:** SQL, Python, Power BI, Phyton, Pandas, SciPy, Statsmodels, Matplotlib, Seaborn. 
 * **Link:** [Ver proyecto](https://github.com/marianaburgos002-hub/-Landing-Page-A-B-Testing-Experiment)
 
-### 2. [Nombre del Proyecto 2]
-* **Overview:** Breve descripción del análisis, métrica clave o modelo construido.
-* **Tools:** Excel, SQL
+### 2. [Análisis Comercial Inmobiliario]
+* **Overview:** Business intelligence project designed to evaluate commercial performance, commission profitability, and customer retention in the real estate sector through a three-view executive dashboard (*Executive Overview*, *Commercial Analysis*, and *Cohort Analysis*).
+* **Tools:** Excel, SQL, Power BI & DAX.
 * **Link:** [Ver proyecto](./ruta-o-url-del-proyecto-2)
 
 ### 3. [Nombre del Proyecto 3]
